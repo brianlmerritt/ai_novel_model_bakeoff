@@ -1,0 +1,27 @@
+# Add/remove as you like. "price" is optional—used for cost estimates when token usage is reported.
+# Use provider:model_id format.
+models:
+- id: openai:gpt-4.1
+  label: GPT-4.1 (OpenAI)
+  price: {input_per_million: 3.0, output_per_million: 12.0}
+- id: openai:gpt-4.1-mini
+  label: GPT-4.1 mini (OpenAI)
+  price: {input_per_million: 0.8, output_per_million: 3.2}
+- id: openai:o4-mini
+  label: o4‑mini reasoning (OpenAI)
+  price: {input_per_million: 1.0, output_per_million: 4.0}
+- id: anthropic:claude-sonnet-4
+  label: Claude Sonnet 4 (Anthropic)
+- id: anthropic:claude-haiku-3
+  label: Claude 3 Haiku (Anthropic)
+- id: google:gemini-1.5-pro
+  label: Gemini 1.5 Pro (Google)
+- id: together:meta-llama/Llama-3.1-70B-Instruct-Turbo
+  label: Llama 3.1 70B (Together)
+
+
+# shared generation params
+params:
+temperature: 0.8
+top_p: 0.9
+max_output_tokens: 1400

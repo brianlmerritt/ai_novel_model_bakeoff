@@ -1,0 +1,12 @@
+.env
+/outputs/*
+!/outputs/.gitkeep
+/manuscript/*
+!/manuscript/.gitkeep
+/style/*
+!/style/.gitkeep
+/prompts/*
+!/prompts/.gitkeep
+/.venv/*
+/prompts/*
+!/prompts/.gitkeep
